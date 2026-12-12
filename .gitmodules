@@ -1,3 +1,0 @@
-[submodule "mlflow-server"]
-	path = mlflow-server
-	url = https://huggingface.co/spaces/oyethomas/mlflow-server
