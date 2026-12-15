@@ -22,6 +22,7 @@ dependencies = [
     "statsmodels>=0.15.0",
     "mlflow==3.18.0",
     "skops==0.16.0",
+    "boto3>=1.45.0",
 ]
 
 [project.scripts]

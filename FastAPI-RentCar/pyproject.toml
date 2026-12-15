@@ -1,0 +1,12 @@
+[project]
+name = "fastapi-rentcar"
+version = "0.1.0"
+requires-python = ">=3.13.3"
+dependencies = [
+    "boto3==1.45.0",
+    "fastapi[standard]>=0.168.0",
+    "mlflow-skinny==3.18.0",
+    "pandas==3.1.1",
+    "scikit-learn==1.9.1",
+    "skops==0.16.0",
+]
