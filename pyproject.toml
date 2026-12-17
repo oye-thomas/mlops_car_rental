@@ -23,6 +23,7 @@ dependencies = [
     "mlflow==3.18.0",
     "skops==0.16.0",
     "boto3>=1.45.0",
+    "streamlit>=1.68.0",
 ]
 
 [project.scripts]
